@@ -1,91 +1,270 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Mahammad Mustafali — Frontend Developer. Selected web projects and digital experiences." />
-  <title>Mahammad Mustafali — Developer Portfolio</title>
-  <style>
-    :root { color-scheme: light; --bg:#f8f9fb; --ink:#141820; --muted:#69717d; --line:#e3e7ec; --accent:#3158dc; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; -webkit-font-smoothing:antialiased; }
-    a { color:inherit; text-decoration:none; }
-    .container { width:min(1100px,calc(100% - 48px)); margin-inline:auto; }
-    header { border-bottom:1px solid var(--line); }
-    .topbar { min-height:76px; display:flex; justify-content:space-between; align-items:center; gap:16px; }
-    .brand { font-size:16px; font-weight:750; letter-spacing:-.035em; }
-    .availability { font-size:12px; color:var(--muted); display:flex; gap:8px; align-items:center; }
-    .dot { width:8px; height:8px; border-radius:50%; background:#20a36a; }
-    .hero { padding:94px 0 85px; max-width:850px; }
-    .eyebrow { font-size:12px; letter-spacing:.17em; text-transform:uppercase; color:var(--accent); font-weight:700; }
-    h1 { font-size:clamp(44px,7vw,86px); line-height:1.04; letter-spacing:-.075em; font-weight:750; margin:22px 0 26px; }
-    .intro { color:var(--muted); font-size:clamp(16px,2vw,20px); line-height:1.7; max-width:650px; }
-    .hero-links { margin-top:34px; display:flex; flex-wrap:wrap; gap:12px; }
-    .button { display:inline-flex; align-items:center; gap:10px; padding:13px 18px; border:1px solid var(--line); border-radius:9px; font-size:13px; font-weight:650; transition:background .2s,transform .2s,border-color .2s; }
-    .button.primary { background:var(--ink); border-color:var(--ink); color:white; }
-    .button:hover { transform:translateY(-2px); border-color:var(--accent); }
-    .button.primary:hover { background:var(--accent); }
-    .section-head { border-top:1px solid var(--line); padding:34px 0 28px; display:flex; align-items:end; justify-content:space-between; gap:20px; }
-    h2 { margin:0; font-size:25px; letter-spacing:-.045em; }
-    .count { color:var(--muted); font-size:13px; }
-    .projects { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; padding-bottom:100px; }
-    .project { min-height:148px; background:white; border:1px solid var(--line); border-radius:13px; padding:24px; display:flex; flex-direction:column; justify-content:space-between; gap:28px; transition:transform .22s,border-color .22s,box-shadow .22s; }
-    .project:hover { transform:translateY(-4px); border-color:#b9c5ef; box-shadow:0 14px 38px rgba(18,32,60,.06); }
-    .project-top { display:flex; justify-content:space-between; align-items:start; gap:16px; }
-    .number { font-size:12px; font-weight:650; color:#9299a3; }
-    .arrow { font-size:21px; color:var(--accent); transition:transform .2s; }
-    .project:hover .arrow { transform:translate(3px,-3px); }
-    .project h3 { font-size:19px; font-weight:680; letter-spacing:-.035em; line-height:1.3; margin:0 0 9px; }
-    .project p { margin:0; color:var(--muted); font-size:13px; line-height:1.5; }
-    .info-grid {display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:26px 0 72px;} .info-grid h3 {font-size:17px;margin:0 0 14px;} .info-grid p {font-size:14px;line-height:1.8;color:var(--muted);margin:0 0 10px;} .skill-tags {display:flex;flex-wrap:wrap;gap:8px;} .skill-tags span {border:1px solid var(--line);background:white;padding:8px 11px;border-radius:7px;font-size:12px;} .contact {padding:26px 0 80px;} .contact a {color:var(--accent);text-decoration:underline;text-underline-offset:4px;}
-    footer { border-top:1px solid var(--line); padding:28px 0 36px; color:var(--muted); font-size:12px; }
-    .footer-inner { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
-    :focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
-    @media(max-width:650px) { .info-grid {grid-template-columns:1fr;} .container { width:min(100% - 32px,1100px); } .topbar { min-height:65px; } .hero { padding:72px 0 64px; } .projects { grid-template-columns:1fr; gap:12px; padding-bottom:70px; } .project { min-height:136px; padding:20px; } .section-head { padding-top:28px; } }
-    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; } }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mahammad Mustafali — Software Engineer | Applied AI &amp; LLM Engineering</title>
+  <meta name="description" content="Software engineer in Baku with 7+ years in full-stack development across government and healthcare. Explore my work with local LLMs, RAG, Python and React.">
+  <link rel="icon" href="./assets/mark.svg">
+  <link rel="preload" href="./assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./artwork.js" defer></script>
+  <script src="./preview.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  </svg>
   <header>
-    <div class="container topbar">
-      <a class="brand" href="#top">Mahammad Mustafali<span style="color:var(--accent)">.</span></a>
-      <span class="availability"><span class="dot" aria-hidden="true"></span>Senior Frontend / Full Stack Developer</span>
+    <div class="wrap topbar">
+      <a class="brand" href="#top"><img src="./assets/mark.svg" width="39" height="36" alt="">Mahammad Mustafali</a>
+      <nav aria-label="Portfolio">
+        <a href="#projects">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn cv" href="./Mahammad_Mustafali_Applied_CV.pdf" download="Mahammad_Mustafali_Applied_CV.pdf">Download CV <svg aria-hidden="true"><use href="#download"/></svg></a>
     </div>
   </header>
-  <main id="top" class="container">
-    <section class="hero" aria-labelledby="hero-title">
-      <span class="eyebrow">Developer Portfolio / Selected Work</span>
-      <h1 id="hero-title">Building digital<br />experiences<span style="color:var(--accent)">.</span></h1>
-      <p class="intro">I'm Mahammad, a frontend-focused Full Stack Developer with 7+ years of experience. I build responsive, production-ready applications using React, Next.js and TypeScript, with backend experience in PHP, Laravel and REST APIs.</p>
-      <div class="hero-links"><a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a><a class="button" href="Mahammad_Mustafali_CV.pdf" download>Download CV ↓</a><a class="button" href="mailto:devmahammadmustafa@gmail.com">Contact me ↗</a></div>
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">Software Engineer<br><em>Applied AI &amp; LLMs</em></h1>
+        <p class="lead">I’ve spent 7+ years building web applications for government, healthcare and digital services. I now build AI assistants that search documents and cite their sources.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore work <svg aria-hidden="true"><use href="#down"/></svg></a>
+          <a class="btn outline" href="mailto:devmahammadmustafa@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true"><canvas width="1500" height="1360"></canvas></div>
     </section>
-    <section class="info-grid" aria-label="Experience and skills"><div><h3>Experience</h3><p><strong>State Tourism Agency of the Republic of Azerbaijan</strong><br>Senior Specialist / Frontend Developer · Aug 2024 – Present</p><p>Previously: Webcoder, ADAS, AzeriMed, Global Management, Medya Turk.</p></div><div><h3>Core technologies</h3><div class="skill-tags"><span>React.js</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span><span>Tailwind CSS</span><span>Redux</span><span>PHP</span><span>Laravel</span><span>REST APIs</span><span>MySQL</span><span>PostgreSQL</span></div></div></section>
-    <section id="projects" aria-labelledby="projects-title">
-      <div class="section-head"><h2 id="projects-title">Selected projects</h2><span class="count">15 projects</span></div>
+
+    <section id="projects" class="wrap">
+      <div class="section-head"><h2>Featured project</h2><span class="rule"></span><span class="eyebrow">Applied AI</span></div>
+      <article class="feature">
+        <div class="feature-info">
+          <h3><img src="./assets/istinad.svg" width="43" height="43" alt="">İstinad AI</h3>
+          <p class="subtitle">Local RAG assistant for Azerbaijani documents</p>
+          <p>I built an assistant that answers questions about an excerpt of Azerbaijan’s Labor Code. Readers can open each citation, see the highlighted passage and compare it with the original PDF.</p>
+          <ul class="tags" aria-label="Project technologies">
+            <li>RAG</li><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>pgvector</li><li>Ollama</li><li>React</li>
+          </ul>
+          <div class="project-actions">
+            <a class="btn cv" href="https://github.com/devmuhammadmustafa/istinad-ai" target="_blank" rel="noopener noreferrer">View on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+        <div class="preview">
+          <a class="screenshot" href="./assets/istinadscreen.png" aria-label="Enlarge İstinad AI screenshot">
+            <span class="capture-bar"><span aria-hidden="true" class="window-dots"></span>Enlarge image
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>
+            </span>
+            <img src="./assets/istinadscreen.png" width="1920" height="945" alt="İstinad AI answering questions in Azerbaijani with the source passage highlighted in the document panel.">
+          </a>
+          <details class="sample">
+            <summary>Read sample conversation <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+            <div class="exchange" lang="az">
+              <p class="question">İlk iş ilində məzuniyyət hüququ nə vaxt yaranır?</p>
+              <p class="answer">İlk iş ilində məzuniyyət hüququ, əmək müqaviləsinin bağlandığı andan etibarən altı ay işlədikdən sonra əmələ gəlir.</p>
+              <details class="citation">
+                <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h5"/></svg>Səh. 4 · Parça 13 <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+                <blockquote><strong>Maddə 131.</strong> İşçinin birinci iş ili üçün əmək məzuniyyətindən istifadə etmək hüququ əmək müqaviləsinin bağlandığı andan etibarən altı ay işlədikdən sonra əmələ gəlir.</blockquote>
+              </details>
+            </div>
+          </details>
+        </div>
+        <section class="capabilities" id="istinad-features" aria-labelledby="istinad-heading">
+          <dl>
+            <div>
+              <dt>LLM integration</dt>
+              <dd>Ollama runs Qwen3 4B and BGE-M3 locally by default. An optional OpenAI configuration supports chat and embeddings.</dd>
+            </div>
+            <div>
+              <dt>PDF processing &amp; embeddings</dt>
+              <dd>I extracted 8 pages with pypdf and split them into 27 overlapping chunks. PostgreSQL and pgvector store each chunk with its page number and 1,024-dimensional embedding.</dd>
+            </div>
+            <div>
+              <dt>Intent classification &amp; routing</dt>
+              <dd>The model selects an action in JSON. Python runs one of two document tools, search or page lookup, or handles a chat or out-of-scope reply.</dd>
+            </div>
+            <div>
+              <dt>Conversation memory</dt>
+              <dd>Query rewriting uses the last four exchanges to clarify follow-up questions. Each chat keeps its own history and remembers names during the session.</dd>
+            </div>
+            <div>
+              <dt>RAG &amp; semantic search</dt>
+              <dd>Vector search ranks passages by cosine similarity. I merge results for the original and rewritten queries, remove duplicates and filter the top six matches.</dd>
+            </div>
+            <div>
+              <dt>Source citations</dt>
+              <dd>The API checks citation IDs against the passages sent to the model. Readers can inspect the search query, similarity scores, response time and highlighted sources.</dd>
+            </div>
+          </dl>
+
+        </section>
+      </article>
+      <dialog id="screen-viewer" aria-labelledby="screen-title">
+        <div class="viewer-tools">
+          <strong id="screen-title">İstinad AI</strong>
+          <button type="button" class="zoom">Actual size</button>
+          <button type="button" class="close" aria-label="Close screenshot" autofocus>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg>
+          </button>
+        </div>
+        <div class="viewer-image">
+          <img src="./assets/istinadscreen.png" alt="İstinad AI conversation and highlighted Labor Code excerpt on page four." width="1920" height="945">
+        </div>
+      </dialog>
+
+      <div class="section-head"><h2>Web projects</h2><span class="rule"></span><span class="eyebrow">15 projects</span></div>
       <div class="projects">
-        <a class="project" href="https://homefix.az/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">01</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>HomeFix</h3><p>Home services platform</p></div></a>
-        <a class="project" href="https://azerbaijan.travel/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">02</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Azerbaijan Travel</h3><p>Official destination website</p></div></a>
-        <a class="project" href="https://www.tourismboard.az/az" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">03</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Azerbaijan Tourism Board</h3><p>Tourism organization website</p></div></a>
-        <a class="project" href="https://www.apfm.az/az" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">04</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>APFM</h3><p>Corporate website</p></div></a>
-        <a class="project" href="https://tourism.gov.az/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">05</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>State Tourism Agency</h3><p>Government information portal</p></div></a>
-        <a class="project" href="https://qarabagh.com/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">06</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Qarabağ FK</h3><p>Football club website</p></div></a>
+          <a href="https://homefix.az/" target="_blank" rel="noopener noreferrer">
+            <span class="index">01</span>
+            <span><strong>HomeFix</strong><small>Home services platform</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://azerbaijan.travel/" target="_blank" rel="noopener noreferrer">
+            <span class="index">02</span>
+            <span><strong>Azerbaijan Travel</strong><small>Official destination website</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://www.tourismboard.az/az" target="_blank" rel="noopener noreferrer">
+            <span class="index">03</span>
+            <span><strong>Azerbaijan Tourism Board</strong><small>Tourism organization website</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://www.apfm.az/az" target="_blank" rel="noopener noreferrer">
+            <span class="index">04</span>
+            <span><strong>APFM</strong><small>Corporate website</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://tourism.gov.az/" target="_blank" rel="noopener noreferrer">
+            <span class="index">05</span>
+            <span><strong>State Tourism Agency</strong><small>Government information portal</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://qarabagh.com/" target="_blank" rel="noopener noreferrer">
+            <span class="index">06</span>
+            <span><strong>Qarabağ FK</strong><small>Football club website</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+      </div>
+      <details class="more">
+        <summary><span class="closed">View all 15 projects</span><span class="opened">Show fewer projects</span><svg aria-hidden="true"><use href="#plus"/></svg></summary>
+        <div class="projects">
+          <a href="https://avtopro.az/" target="_blank" rel="noopener noreferrer">
+            <span class="index">07</span>
+            <span><strong>AvtoPro</strong><small>Online auto parts store</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://aptekonline.az/" target="_blank" rel="noopener noreferrer">
+            <span class="index">08</span>
+            <span><strong>Aptek Online</strong><small>Online pharmacy</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://vitam.az/" target="_blank" rel="noopener noreferrer">
+            <span class="index">09</span>
+            <span><strong>Vitam</strong><small>Advertising and furniture solutions</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://www.zeytunpharma.az" target="_blank" rel="noopener noreferrer">
+            <span class="index">10</span>
+            <span><strong>Zeytun Pharma</strong><small>Pharmaceutical company website</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://education.zeytunpharma.az/login" target="_blank" rel="noopener noreferrer">
+            <span class="index">11</span>
+            <span><strong>Zeytun Pharma Education</strong><small>Online training and examination platform</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://alias.az/" target="_blank" rel="noopener noreferrer">
+            <span class="index">12</span>
+            <span><strong>Alias Group</strong><small>Consulting company website</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="http://smartwaste.az/" target="_blank" rel="noopener noreferrer">
+            <span class="index">13</span>
+            <span><strong>SmartWaste</strong><small>Waste management services</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://telebe.az/az" target="_blank" rel="noopener noreferrer">
+            <span class="index">14</span>
+            <span><strong>Tələbə.az</strong><small>Education, student life and career opportunities platform</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="https://giftcard.az/az" target="_blank" rel="noopener noreferrer">
+            <span class="index">15</span>
+            <span><strong>Giftcard.az</strong><small>Gift card platform</small></span>
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+        </div>
+      </details>
+    </section>
 
+    <section id="experience" class="wrap">
+      <div class="section-head"><h2>Experience</h2><span class="rule"></span><span class="eyebrow">Since 2018</span></div>
+      <article class="job">
+        <div class="date">Aug 2024 – Present</div>
+        <div><h3>Senior Specialist / Frontend Developer</h3><p class="company">State Tourism Agency of the Republic of Azerbaijan</p></div>
+        <p>I maintain government web applications, integrate REST APIs and build reusable components for desktop and mobile.</p>
+      </article>
+      <article class="job">
+        <div class="date">Mar 2022 – Jul 2024</div>
+        <div><h3>Frontend Developer</h3><p class="company">Webcoder</p></div>
+        <p>I built React and Next.js applications, connected them to backend services and improved interface performance.</p>
+      </article>
+      <article class="job">
+        <div class="date">Mar 2022 – Jul 2024</div>
+        <div><h3>Frontend Instructor</h3><p class="company">ADAS · Azerbaijan Digital Arts School</p></div>
+        <p>I taught frontend development through practical exercises and project-based lessons.</p>
+      </article>
+      <article class="job">
+        <div class="date">May 2021 – Feb 2022</div>
+        <div><h3>Full Stack Developer</h3><p class="company">AzeriMed</p></div>
+        <p>I built React interfaces and PHP/Laravel services for healthcare applications, wrote database queries and supported releases.</p>
+      </article>
+      <article class="job">
+        <div class="date">Jun 2020 – May 2021</div>
+        <div><h3>Backend Developer</h3><p class="company">Global Management</p></div>
+        <p>I developed Laravel services, integrated third-party APIs and resolved production issues.</p>
+      </article>
+      <article class="job">
+        <div class="date">Mar 2018 – Apr 2020</div>
+        <div><h3>Frontend Developer</h3><p class="company">Medya Turk</p></div>
+        <p>I built and maintained web interfaces with HTML, CSS, JavaScript and jQuery.</p>
+      </article>
+    </section>
 
-        <a class="project" href="https://avtopro.az/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">07</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>AvtoPro</h3><p>Online auto parts store</p></div></a>
-        <a class="project" href="https://aptekonline.az/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">08</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Aptek Online</h3><p>Online pharmacy</p></div></a>
-        <a class="project" href="https://vitam.az/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">09</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Vitam</h3><p>Advertising and furniture solutions</p></div></a>
-        <a class="project" href="https://www.zeytunpharma.az" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">10</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Zeytun Pharma</h3><p>Pharmaceutical company website</p></div></a>
-        <a class="project" href="https://education.zeytunpharma.az/login" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">11</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Zeytun Pharma Education</h3><p>Online training and examination platform</p></div></a>
-        <a class="project" href="https://alias.az/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">12</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Alias Group</h3><p>Consulting company website</p></div></a>
-        <a class="project" href="http://smartwaste.az/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">13</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>SmartWaste</h3><p>Waste management services</p></div></a>
-
-        <a class="project" href="https://telebe.az/az" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">14</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Tələbə.az</h3><p>Education, student life and career opportunities platform</p></div></a>
-        <a class="project" href="https://giftcard.az/az" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">15</span><span class="arrow" aria-hidden="true">↗</span></div><div><h3>Giftcard.az</h3><p>Gift card platform</p></div></a>
+    <section id="skills" class="wrap">
+      <div class="section-head"><h2>Technical skills</h2><span class="rule"></span></div>
+      <div class="skills">
+        <div><h3>Applied AI &amp; LLMs</h3><p>LLM Integration, RAG, Embeddings, Vector Databases, Function Calling, MCP and AI Agents.</p><p>Semantic search and local inference with Ollama, Qwen3 and BGE-M3.</p></div>
+        <div><h3>Backend &amp; data</h3><p>Python, FastAPI, Pydantic, PHP, Laravel, REST APIs, SQL, PostgreSQL, pgvector and MySQL.</p></div>
+        <div><h3>Frontend engineering</h3><p>React, Next.js, TypeScript, JavaScript, Redux Toolkit, React Query, Tailwind CSS and responsive UI design.</p></div>
+        <div><h3>Testing &amp; delivery</h3><p>Git, Docker Compose, pytest, Jest, Vitest, Playwright, CI/CD and production support.</p></div>
+      </div>
+      <div class="study"><strong>Additional AI topics</strong><span>Fine-tuning, LoRA and LLM evaluation</span></div>
+      <div class="study"><strong>Education</strong><span>Bachelor’s degree in Computer Science and Programming · Baku State University</span></div>
+    </section>
+    <section id="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <h2>Get in touch</h2>
+          <p>I’m interested in applied AI and software engineering roles in banking and the public sector.</p>
+          <div class="links">
+            <a href="mailto:devmahammadmustafa@gmail.com">devmahammadmustafa@gmail.com</a>
+            <a href="tel:+994772770003">+994 77 277 00 03</a>
+            <a href="https://github.com/devmuhammadmustafa" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+        <a class="btn cv" href="./Mahammad_Mustafali_Applied_CV.pdf" download="Mahammad_Mustafali_Applied_CV.pdf">Download CV <svg aria-hidden="true"><use href="#download"/></svg></a>
       </div>
     </section>
-    <section class="contact" aria-label="Contact"><div class="section-head"><h2>Let's work together</h2></div><p>Based in Baku, Azerbaijan · <a href="mailto:devmahammadmustafa@gmail.com">devmahammadmustafa@gmail.com</a> · <a href="tel:+994772770003">+994 77 277 00 03</a></p></section>
   </main>
-  <footer><div class="container footer-inner"><span>© 2026 Mahammad Mustafali</span></div></footer>
+  <footer class="wrap"><span>© 2026 Mahammad Mustafali</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
